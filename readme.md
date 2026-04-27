@@ -1,6 +1,8 @@
-# Hi, I'm Rajnish Kumar 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=500&lines=Hi+there%2C+I'm+Rajnish+Kumar+%F0%9F%91%8B;Full+Stack+Developer;Building+modern+web+apps;Passionate+about+clean+code)](https://git.io/typing-svg)
 
-I'm a developer from India focused on building clean, modern web applications. I enjoy working with React, TypeScript, and creating seamless user experiences.
+---
+
+I'm a developer from India focused on building clean, modern web applications. I enjoy working with React, TypeScript, and creating seamless user experiences. Always learning, always building.
 
 ---
 
@@ -48,5 +50,5 @@ I'm a developer from India focused on building clean, modern web applications. I
 
 ## Let's Connect
 
-📧 rajnish.kumar@example.com  
+📧 rajnish.kumarschool911@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/rajnish-kumar-25ab53346)
