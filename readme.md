@@ -31,7 +31,7 @@ I'm a developer from India focused on building clean, modern web applications. I
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
       </p>
-      <a href="https://github.com/rajmehta23/rajnish-portfolio">→ View repo</a>
+      <a href="https://rajmehta23.github.io/rajnish-portfolio/">→ See Live</a> &nbsp;·&nbsp; <a href="https://github.com/rajmehta23/rajnish-portfolio">→ View Repo</a>
     </td>
     <td width="50%" valign="top">
       <h3>FoodieAI &nbsp;<sup><sub>collab</sub></sup></h3>
